@@ -55,3 +55,8 @@ Contributions are welcome. Please open an issue to discuss larger changes before
 - Improve documentation and setup instructions.
 - Add screenshots and usage examples.
 - Explore AI-agent workflows to help maintain the project.
+
+
+## Automation
+
+This repository uses GitHub Actions for continuous integration. The CI workflow in `.github/workflows/ci.yml` runs on pushes and pull requests to `main` (and can be started manually). It verifies the public project files (README and Flutter `pubspec.yaml`), installs Flutter dependencies, and runs `flutter analyze` on the app in `aziz_graphics_app/`.
