@@ -1,0 +1,12 @@
+name: Validate workflows
+on: [push, pull_request]
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check workflow files
+        run: |
+          test -f README.md
+          find . -name '*.md' | wc -l
+          python3 shaproot-power-workflow/scripts/segment_plan.py --help || true

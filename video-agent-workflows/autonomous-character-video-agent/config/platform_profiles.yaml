@@ -1,0 +1,10 @@
+default:
+  aspect_ratio: "9:16"
+  safe_area: Keep faces and key props away from extreme edges and platform UI overlays.
+  export: {container: mp4, codec: h264, audio: aac, width: 1080, height: 1920, fps: 30}
+youtube_shorts:
+  note: Vertical short-form framing; keep metadata separate from rendered video unless captions are needed.
+instagram_reels:
+  note: Keep key action centered and clear of interface overlays.
+tiktok:
+  note: Prioritize immediate visual hook and central action.

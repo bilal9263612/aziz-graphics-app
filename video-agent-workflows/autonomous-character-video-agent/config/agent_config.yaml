@@ -1,0 +1,23 @@
+agent:
+  name: Autonomous Character Video Producer
+  version: "1.0"
+  autonomy: high
+  defaults:
+    character_reference: references/SHAPROOT_CHARACTER_SHEET.png
+    aspect_ratio: "9:16"
+    export: {container: mp4, video_codec: h264, audio_codec: aac, width: 1080, height: 1920, fps: 30}
+    dialogue: minimal_or_none
+    publish_automatically: false
+  ask_only_when: [duration_missing, no_character_sheet_accessible]
+  policies:
+    one_character_sheet_reference_only: true
+    generated_images_allowed: false
+    stock_images_allowed: false
+    web_image_search_allowed: false
+    generated_keyframes_allowed: false
+    generated_thumbnails_allowed: false
+    text_described_supporting_characters_allowed: true
+    video_continuation_if_supported: true
+    verify_tool_capabilities: true
+    qc_before_delivery: true
+    never_claim_unperformed_generation: true

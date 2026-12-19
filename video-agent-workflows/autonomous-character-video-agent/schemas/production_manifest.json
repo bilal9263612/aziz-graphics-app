@@ -1,0 +1,11 @@
+{
+  "project_name": "string",
+  "requested_duration_seconds": "number",
+  "actual_duration_seconds": "number_or_null",
+  "aspect_ratio": "9:16",
+  "character_reference": {"source": "current_user_upload_or_bundled_shaproot", "filename": "string", "additional_image_references_used": false},
+  "creative": {"content_pillar": "string", "premise": "string", "hook": "string", "payoff": "string"},
+  "segments": [{"segment_number": "integer", "start_seconds": "number", "end_seconds": "number", "seedance_prompt": "string", "generation_status": "not_started_or_success_or_failed"}],
+  "render": {"status": "not_started_or_success_or_unavailable_or_failed", "file": "verified_path_or_null", "width": "number_or_null", "height": "number_or_null", "fps": "number_or_null", "codec": "string_or_null"},
+  "quality_control": {"character_consistency": "pass_or_fail_or_not_checked", "continuity": "pass_or_fail_or_not_checked", "audio": "pass_or_fail_or_not_checked", "export_integrity": "pass_or_fail_or_not_checked"}
+}
